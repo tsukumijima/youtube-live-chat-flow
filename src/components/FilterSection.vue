@@ -14,7 +14,7 @@ export default defineComponent({
   setup() {
     const handleClickLink = () => {
       window.open(
-        'https://chrome.google.com/webstore/detail/chat-filter-for-youtube-l/jalcplhakmckbmlbidmbmpaegcpbejog'
+        'https://chromewebstore.google.com/detail/chat-filter-for-youtube-l/jalcplhakmckbmlbidmbmpaegcpbejog'
       )
     }
 
